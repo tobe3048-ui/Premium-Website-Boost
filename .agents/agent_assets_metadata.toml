@@ -1,0 +1,62 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "A_iZ_Eyi3qA1NeDZfheuA"
+uri = "file://artifacts/lumiere/public/images/hero.png"
+type = "image"
+title = "Luxury nail salon interior"
+
+[[generated]]
+id = "cW9QNThBgNc-0TA4pBQju"
+uri = "file://artifacts/lumiere/public/images/gallery-1.png"
+type = "image"
+title = "Close-up elegant nail art"
+
+[[generated]]
+id = "MrMtgaiLNkjlgzKper3yK"
+uri = "file://artifacts/lumiere/public/images/gallery-2.png"
+type = "image"
+title = "Hands receiving manicure treatment"
+
+[[generated]]
+id = "JDRy4fbNJA1Bg8L2fzEYj"
+uri = "file://artifacts/lumiere/public/images/gallery-3.png"
+type = "image"
+title = "Nail polish still-life"
+
+[[generated]]
+id = "MsdFc8fvco1UP69L4Ko6a"
+uri = "file://artifacts/lumiere/public/images/gallery-4.png"
+type = "image"
+title = "Luxury pedicure footbath"
+
+[[generated]]
+id = "l0dmWArq3Kz9sV4Bxww_L"
+uri = "file://artifacts/lumiere/public/images/gallery-5.png"
+type = "image"
+title = "Minimalist elegant gel manicure"
+
+[[generated]]
+id = "wSpwtEJaEFHPx6E5pTEbf"
+uri = "file://artifacts/lumiere/public/images/gallery-6.png"
+type = "image"
+title = "Luxury spa interior details"
+
+[[generated]]
+id = "Dogigl8LceWOLMWvRvuVJ"
+uri = "file://artifacts/lumiere/public/images/services-manicure.png"
+type = "image"
+title = "Classic manicure on dark wood"
+
+[[generated]]
+id = "j5E0QIyf0EqAbGTFnAw-F"
+uri = "file://artifacts/lumiere/public/images/services-pedicure.png"
+type = "image"
+title = "Serene luxury spa pedicure"
+
+[[generated]]
+id = "7Pjn6TmPznulI7aJCC8fP"
+uri = "file://artifacts/lumiere/public/images/services-enhancements.png"
+type = "image"
+title = "Premium nail enhancements"
