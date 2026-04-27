@@ -10,7 +10,7 @@ const highlights = [
   {
     icon: Clock,
     title: 'Open 7 Days',
-    desc: 'Mon – Sat: 9:30am – 7:30pm  |  Sun: 10am – 6pm',
+    desc: 'Mon – Fri: 9am – 8pm  |  Sat: 8am – 8pm  |  Sun: 10am – 6pm',
   },
   {
     icon: Award,

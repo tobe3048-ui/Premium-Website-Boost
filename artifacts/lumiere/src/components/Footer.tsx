@@ -1,8 +1,8 @@
 import { MapPin, Phone, Clock, Instagram, Facebook } from 'lucide-react';
 
 const hours = [
-  { day: 'Monday – Friday', time: '9:30am – 7:30pm' },
-  { day: 'Saturday', time: '9:00am – 7:00pm' },
+  { day: 'Monday – Friday', time: '9:00am – 8:00pm' },
+  { day: 'Saturday', time: '8:00am – 8:00pm' },
   { day: 'Sunday', time: '10:00am – 6:00pm' },
 ];
 
@@ -58,7 +58,7 @@ export default function Footer() {
               <li className="flex items-start gap-4">
                 <MapPin size={16} strokeWidth={1.5} className="text-secondary/70 mt-0.5 flex-shrink-0" />
                 <p className="font-sans text-sm font-light text-white/70 leading-relaxed">
-                  1420 Larimer St, Suite 200<br />Denver, CO 80202
+                  507 Broadway Ave #102<br />Denver, CO 80203
                 </p>
               </li>
               <li className="flex items-center gap-4">
