@@ -2,6 +2,7 @@ import Navbar from "../components/Navbar";
 import Hero from "../components/Hero";
 import Intro from "../components/Intro";
 import Services from "../components/Services";
+import Team from "../components/Team";
 import Gallery from "../components/Gallery";
 import Reviews from "../components/Reviews";
 import Footer from "../components/Footer";
@@ -14,6 +15,7 @@ export default function Home() {
         <Hero />
         <Intro />
         <Services />
+        <Team />
         <Gallery />
         <Reviews />
       </main>

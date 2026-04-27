@@ -60,3 +60,27 @@ id = "7Pjn6TmPznulI7aJCC8fP"
 uri = "file://artifacts/lumiere/public/images/services-enhancements.png"
 type = "image"
 title = "Premium nail enhancements"
+
+[[generated]]
+id = "YfGsThUz0aYc445Ly67e0"
+uri = "file://artifacts/lumiere/public/images/team-sofia.png"
+type = "image"
+title = "team sofia portrait"
+
+[[generated]]
+id = "CWR7VaxAcvcfuljWADgf4"
+uri = "file://artifacts/lumiere/public/images/team-maya.png"
+type = "image"
+title = "team maya portrait"
+
+[[generated]]
+id = "N1tmdsH4SwfJ-SBTeTM7L"
+uri = "file://artifacts/lumiere/public/images/team-isabela.png"
+type = "image"
+title = "team isabela portrait"
+
+[[generated]]
+id = "u4rOYjmsoL0JENxKUqO9F"
+uri = "file://artifacts/lumiere/public/images/team-naomi.png"
+type = "image"
+title = "team naomi portrait"
