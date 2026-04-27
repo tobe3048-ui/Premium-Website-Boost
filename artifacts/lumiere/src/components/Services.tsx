@@ -1,5 +1,6 @@
 import { motion } from 'framer-motion';
 import type { CSSProperties } from 'react';
+import { useBooking } from './BookingPanel';
 
 type Category = {
   id: string;
@@ -154,14 +155,23 @@ export default function Services() {
           transition={{ duration: 0.8 }}
           className="text-center mt-16 md:mt-20"
         >
-          <a
-            href="#contact"
-            className="inline-flex items-center justify-center border border-foreground text-foreground font-sans text-xs font-medium tracking-[0.2em] uppercase px-10 sm:px-12 py-4 sm:py-5 transition-all duration-500 hover:bg-foreground hover:text-background"
-          >
-            Book Your Service
-          </a>
+          <ServicesBookButton />
         </motion.div>
       </div>
     </section>
   );
 }
+
+function ServicesBookButton() {
+  const { openBooking } = useBooking();
+  return (
+    <button
+      type="button"
+      onClick={openBooking}
+      className="inline-flex items-center justify-center border border-foreground text-foreground font-sans text-xs font-medium tracking-[0.2em] uppercase px-10 sm:px-12 py-4 sm:py-5 transition-all duration-500 hover:bg-foreground hover:text-background cursor-pointer"
+    >
+      Book Your Service
+    </button>
+  );
+}
+

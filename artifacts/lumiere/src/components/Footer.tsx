@@ -1,4 +1,5 @@
 import { MapPin, Phone, Clock, Instagram, Facebook } from 'lucide-react';
+import { useBooking } from './BookingPanel';
 
 const hours = [
   { day: 'Monday – Friday', time: '9:00am – 8:00pm' },
@@ -78,12 +79,7 @@ export default function Footer() {
             <p className="font-sans text-sm font-light text-white/60 leading-relaxed mb-8">
               Book online or give us a call. Walk-ins welcome based on availability.
             </p>
-            <a
-              href="#"
-              className="inline-flex items-center justify-center border border-secondary text-secondary font-sans text-xs font-medium tracking-[0.2em] uppercase px-8 py-4 transition-all duration-300 hover:bg-secondary hover:text-primary-foreground w-full text-center"
-            >
-              Book Online
-            </a>
+            <FooterBookButton />
           </div>
           
         </div>
@@ -106,5 +102,18 @@ export default function Footer() {
         </div>
       </div>
     </footer>
+  );
+}
+
+function FooterBookButton() {
+  const { openBooking } = useBooking();
+  return (
+    <button
+      type="button"
+      onClick={openBooking}
+      className="inline-flex items-center justify-center border border-secondary text-secondary font-sans text-xs font-medium tracking-[0.2em] uppercase px-8 py-4 transition-all duration-300 hover:bg-secondary hover:text-primary-foreground w-full text-center cursor-pointer"
+    >
+      Book Online
+    </button>
   );
 }

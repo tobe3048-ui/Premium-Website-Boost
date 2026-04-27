@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { motion } from 'framer-motion';
 import type { CSSProperties } from 'react';
+import { useBooking } from './BookingPanel';
 
 type TeamMember = {
   id: string;
@@ -73,6 +74,7 @@ const team: TeamMember[] = [
 
 function FlipCard({ member }: { member: TeamMember }) {
   const [flipped, setFlipped] = useState(false);
+  const { openBooking } = useBooking();
 
   return (
     <div
@@ -160,13 +162,16 @@ function FlipCard({ member }: { member: TeamMember }) {
             ))}
           </ul>
 
-          <a
-            href="#contact"
-            onClick={(e) => e.stopPropagation()}
-            className="inline-flex items-center justify-center bg-white/95 text-foreground font-sans text-[11px] font-medium tracking-[0.2em] uppercase px-7 py-3 transition-transform duration-300 hover:-translate-y-0.5 hover:bg-white"
+          <button
+            type="button"
+            onClick={(e) => {
+              e.stopPropagation();
+              openBooking();
+            }}
+            className="inline-flex items-center justify-center bg-white/95 text-foreground font-sans text-[11px] font-medium tracking-[0.2em] uppercase px-7 py-3 transition-transform duration-300 hover:-translate-y-0.5 hover:bg-white cursor-pointer"
           >
             Book an Appointment
-          </a>
+          </button>
         </div>
       </div>
 

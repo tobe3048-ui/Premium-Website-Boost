@@ -1,5 +1,6 @@
 import { motion } from 'framer-motion';
 import { Sparkles, Clock, Award } from 'lucide-react';
+import { useBooking } from './BookingPanel';
 
 const highlights = [
   {
@@ -20,6 +21,7 @@ const highlights = [
 ];
 
 export default function Intro() {
+  const { openBooking } = useBooking();
   return (
     <section id="intro" className="bg-background py-32 px-6 overflow-hidden">
       <div className="max-w-7xl mx-auto">
@@ -58,12 +60,13 @@ export default function Intro() {
             </div>
             
             <div className="mt-12">
-              <a
-                href="#contact"
-                className="inline-flex items-center font-sans text-xs font-medium tracking-[0.2em] uppercase text-foreground relative after:absolute after:bottom-[-6px] after:left-0 after:w-full after:h-[1px] after:bg-foreground hover:text-secondary hover:after:bg-secondary transition-colors duration-300"
+              <button
+                type="button"
+                onClick={openBooking}
+                className="inline-flex items-center font-sans text-xs font-medium tracking-[0.2em] uppercase text-foreground relative after:absolute after:bottom-[-6px] after:left-0 after:w-full after:h-[1px] after:bg-foreground hover:text-secondary hover:after:bg-secondary transition-colors duration-300 cursor-pointer"
               >
                 Schedule a Visit
-              </a>
+              </button>
             </div>
           </motion.div>
 

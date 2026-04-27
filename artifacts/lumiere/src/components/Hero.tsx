@@ -1,7 +1,9 @@
 import { motion } from 'framer-motion';
 import { ChevronDown, MapPin, Clock, Award, Star } from 'lucide-react';
+import { useBooking } from './BookingPanel';
 
 export default function Hero() {
+  const { openBooking } = useBooking();
   return (
     <section className="relative h-[100svh] min-h-[700px] max-h-[1000px] overflow-hidden bg-primary flex flex-col">
       {/* Background Image */}
@@ -87,12 +89,13 @@ export default function Hero() {
             transition={{ duration: 0.8, delay: 0.85 }}
             className="flex flex-wrap gap-4"
           >
-            <a
-              href="#contact"
-              className="inline-flex items-center justify-center bg-secondary text-secondary-foreground font-sans text-xs font-medium tracking-[0.2em] uppercase px-10 py-4 transition-transform duration-300 hover:-translate-y-1"
+            <button
+              type="button"
+              onClick={openBooking}
+              className="inline-flex items-center justify-center bg-secondary text-secondary-foreground font-sans text-xs font-medium tracking-[0.2em] uppercase px-10 py-4 transition-transform duration-300 hover:-translate-y-1 cursor-pointer"
             >
               Book Appointment
-            </a>
+            </button>
             <a
               href="#services"
               className="inline-flex items-center justify-center border border-white/40 text-white font-sans text-xs font-medium tracking-[0.2em] uppercase px-10 py-4 transition-all duration-300 hover:bg-white hover:text-primary"

@@ -84,3 +84,27 @@ id = "u4rOYjmsoL0JENxKUqO9F"
 uri = "file://artifacts/lumiere/public/images/team-naomi.png"
 type = "image"
 title = "team naomi portrait"
+
+[[generated]]
+id = "kUI38mqNk7CQ0ur3yrBpq"
+uri = "file://attached_assets/generated_images/generated_image_0.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "7zllxIk_u2sfKIFBGPHuW"
+uri = "file://attached_assets/generated_images/generated_image_1.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "1yHhC4hkS6FYrrYsJ5npk"
+uri = "file://attached_assets/generated_images/generated_image_2.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "-ny2LEuNSWA1cb9uT5gI9"
+uri = "file://attached_assets/generated_images/generated_image_3.png"
+type = "image"
+title = "generated_image"

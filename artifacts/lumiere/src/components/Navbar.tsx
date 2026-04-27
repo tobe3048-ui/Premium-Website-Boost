@@ -1,10 +1,12 @@
 import { useState, useEffect } from 'react';
 import { Menu, X } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
+import { useBooking } from './BookingPanel';
 
 export default function Navbar() {
   const [scrolled, setScrolled] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
+  const { openBooking } = useBooking();
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 50);
@@ -56,16 +58,17 @@ export default function Navbar() {
           </ul>
 
           {/* CTA */}
-          <a
-            href="#contact"
-            className={`hidden md:inline-flex items-center justify-center font-sans text-xs font-medium tracking-[0.2em] uppercase px-8 py-3.5 transition-all duration-500 border ${
+          <button
+            type="button"
+            onClick={openBooking}
+            className={`hidden md:inline-flex items-center justify-center font-sans text-xs font-medium tracking-[0.2em] uppercase px-8 py-3.5 transition-all duration-500 border cursor-pointer ${
               scrolled
                 ? 'border-primary text-primary hover:bg-primary hover:text-primary-foreground'
                 : 'border-white text-white hover:bg-white hover:text-primary'
             }`}
           >
             Book Now
-          </a>
+          </button>
 
           {/* Mobile Toggle */}
           <button
@@ -100,13 +103,16 @@ export default function Navbar() {
                   </li>
                 ))}
                 <li className="pt-4 border-t border-border">
-                  <a
-                    href="#contact"
-                    onClick={() => setMenuOpen(false)}
+                  <button
+                    type="button"
+                    onClick={() => {
+                      setMenuOpen(false);
+                      openBooking();
+                    }}
                     className="block text-center bg-primary text-primary-foreground font-sans text-xs font-medium tracking-[0.2em] uppercase px-6 py-4 w-full"
                   >
                     Book Now
-                  </a>
+                  </button>
                 </li>
               </ul>
             </motion.div>
